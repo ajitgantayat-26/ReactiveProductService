@@ -1,0 +1,9 @@
+#app:
+#  postgres:
+#    url: r2dbc:postgresql://localhost:5432/mydatabase
+#    username: postgres
+#    password: postgres
+#  mysql:
+#    url: r2dbc:mysql://localhost:3306/new_schema
+#    username: mysql
+#    password: mysql@123
